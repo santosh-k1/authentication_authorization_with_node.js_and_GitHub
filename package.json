@@ -1,0 +1,23 @@
+{
+  "name": "demo_package",
+  "version": "0.0.1",
+  "description": "This is sample package",
+  "keywords": [
+    "Sample",
+    "package",
+    "create"
+  ],
+  "license": "ISC",
+  "author": "Front-end comp",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express-session": "^1.18.2",
+    "express.js": "^1.0.0",
+    "passport": "^0.7.0",
+    "passport-github": "^1.1.0"
+  }
+}
